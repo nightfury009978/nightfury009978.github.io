@@ -1,1 +1,10 @@
-
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.nightfury009978.twa",
+      "sha256_cert_fingerprints": ["3F:C0:B2:97:21:F2:EA:3F:A8:64:FE:EA:FF:61:02:94:E6:82:51:1D:C0:31:AB:8E:FC:0A:FB:76:F0:97:3C:84"]
+    }
+  }
+]
